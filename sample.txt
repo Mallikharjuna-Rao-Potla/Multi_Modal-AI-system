@@ -1,5 +1,0 @@
-Name of the customer : Mallikharjuna
-DOB : 21-08-1996
-Login Date : 12-02-2026
-first order date : 23-04-2026
-total bill : 3000
