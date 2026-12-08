@@ -166,5 +166,4 @@ elif option == "Document":
         
         
 
-except Exception as e:
-    print("IP detection error:", e)
+
