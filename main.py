@@ -20,6 +20,19 @@ model = ChatGoogleGenerativeAI(
     model = "gemini-3.5-flash-lite"
 
 )
+import requests
+
+try:
+    response = requests.get(
+        "https://ipinfo.io/json",
+        timeout=10
+    )
+
+    print("RENDER SERVER LOCATION:")
+    print(response.json())
+
+except Exception as e:
+    print("Location detection failed:", e)
 
 # display the response in a professional way
 def display_response(response):
@@ -152,15 +165,6 @@ elif option == "Document":
         display_response(response)
         
         
-import requests
-
-try:
-    response = requests.get(
-        "https://api.ipify.org",
-        timeout=10
-    )
-
-    print("Render Outgoing IP:", response.text)
 
 except Exception as e:
     print("IP detection error:", e)
