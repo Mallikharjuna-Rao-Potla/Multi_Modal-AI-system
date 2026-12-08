@@ -5,6 +5,7 @@
 # libraries
 import streamlit as st
 import base64
+
 from dotenv import load_dotenv # will help to load API key.
 from langchain_google_genai import ChatGoogleGenerativeAI
 
@@ -149,3 +150,17 @@ elif option == "Document":
 
         response = model.invoke([{"role": "user", "content": message}])
         display_response(response)
+        
+        
+import requests
+
+try:
+    response = requests.get(
+        "https://api.ipify.org",
+        timeout=10
+    )
+
+    print("Render Outgoing IP:", response.text)
+
+except Exception as e:
+    print("IP detection error:", e)
